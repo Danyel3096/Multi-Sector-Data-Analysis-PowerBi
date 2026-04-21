@@ -1,8 +1,5 @@
-# Panel de operaciones estratégicas: Información empresarial con Power BI
+# 🚀 Panel de operaciones estratégicas: Información empresarial con Power BI
 <!-- Strategic Operations Dashboard: Business Intelligence Insights with Power BI -->
-
-# 🚀 Analítica Avanzada y Optimización de Consultas con SQL & BigQuery
-
 ## 🎯 Objetivo del Proyecto
 El objetivo de este proyecto fue diseñar y desarrollar tableros de control (dashboard) integrales que permitan visualizar el rendimiento operativo, identificando patrones de comportamiento y cuellos de botella mediante la integración de tres datasets distintos.
 
