@@ -25,7 +25,7 @@ En este nivel, he implementado soluciones que van más allá del CRUD básico:
 
 ## 📂 Contenido del Repositorio
 1. **Dashboard interactivo de empleados:** [Gráficos de anillos, barras agrupadas, gráfico de líneas, tarjetas con datos importantes y segmentadores de datos]
-![Screenshot 1](./Screenshots/01_Employess_Dashboard.png)
+![Screenshot 1](./Screenshots/01_Employees_Dashboard.png)
 
 2. **Dashboard de estudiantes:** [Gráficos de anillos y barras agrupadas]
 ![Screenshot 2](./Screenshots/02_Students_Dashboard.png)
